@@ -165,6 +165,7 @@
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Ramkumar811311/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/Ramkumar811311/DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Ramkumar811311/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Ramkumar811311/DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Ramkumar811311/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Ramkumar811311/DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -371,6 +372,7 @@
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/Ramkumar811311/DSA/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ramkumar811311/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ramkumar811311/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ramkumar811311/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Ramkumar811311/DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ramkumar811311/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -424,6 +426,7 @@
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/Ramkumar811311/DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Ramkumar811311/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Ramkumar811311/DSA/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
+| [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 ## Sliding Window
 |  |
 | ------- |
@@ -981,6 +984,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ramkumar811311/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Ramkumar811311/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/Ramkumar811311/DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
+| [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 ## Binary Indexed Tree
 |  |
 | ------- |
