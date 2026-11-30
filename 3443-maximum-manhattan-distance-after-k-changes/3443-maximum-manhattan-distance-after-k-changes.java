@@ -21,9 +21,8 @@ class Solution {
             int dist = Math.abs(x) + Math.abs(y);
             int waste = step - dist;
             int extra = 0;
-            if (waste != 0) {
-                extra = Math.min(2 * k, waste);
-            }
+
+            extra = Math.min(2 * k, waste);
             maxDist = Math.max(maxDist, dist + extra);
         }
         return maxDist;
