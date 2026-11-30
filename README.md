@@ -419,6 +419,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ramkumar811311/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Ramkumar811311/DSA/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Ramkumar811311/DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Ramkumar811311/DSA/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Ramkumar811311/DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2405-optimal-partition-of-string](https://github.com/Ramkumar811311/DSA/tree/master/2405-optimal-partition-of-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Ramkumar811311/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -613,6 +614,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ramkumar811311/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Ramkumar811311/DSA/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Ramkumar811311/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Ramkumar811311/DSA/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [3068-find-the-maximum-sum-of-node-values](https://github.com/Ramkumar811311/DSA/tree/master/3068-find-the-maximum-sum-of-node-values) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/Ramkumar811311/DSA/tree/master/3218-minimum-cost-for-cutting-cake-i) |
 ## Bipartite Graph
@@ -880,6 +882,7 @@
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/Ramkumar811311/DSA/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ramkumar811311/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Ramkumar811311/DSA/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Ramkumar811311/DSA/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/Ramkumar811311/DSA/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2405-optimal-partition-of-string](https://github.com/Ramkumar811311/DSA/tree/master/2405-optimal-partition-of-string) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Ramkumar811311/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -1046,4 +1049,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ramkumar811311/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Memoization
+|  |
+| ------- |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Ramkumar811311/DSA/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 <!---LeetCode Topics End-->
