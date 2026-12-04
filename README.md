@@ -429,6 +429,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Ramkumar811311/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Ramkumar811311/DSA/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ramkumar811311/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -679,6 +680,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramkumar811311/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/Ramkumar811311/DSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/Ramkumar811311/DSA/tree/master/3218-minimum-cost-for-cutting-cake-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ramkumar811311/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
