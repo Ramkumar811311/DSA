@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Ramkumar811311/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Ramkumar811311/DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Ramkumar811311/DSA/tree/master/0014-longest-common-prefix) |
 | [0018-4sum](https://github.com/Ramkumar811311/DSA/tree/master/0018-4sum) |
 | [0045-jump-game-ii](https://github.com/Ramkumar811311/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Ramkumar811311/DSA/tree/master/0053-maximum-subarray) |
@@ -388,6 +389,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ramkumar811311/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Ramkumar811311/DSA/tree/master/0006-zigzag-conversion) |
+| [0014-longest-common-prefix](https://github.com/Ramkumar811311/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Ramkumar811311/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Ramkumar811311/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0127-word-ladder](https://github.com/Ramkumar811311/DSA/tree/master/0127-word-ladder) |
@@ -1058,4 +1060,8 @@
 |  |
 | ------- |
 | [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Ramkumar811311/DSA/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Ramkumar811311/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
