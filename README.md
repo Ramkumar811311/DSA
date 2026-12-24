@@ -440,6 +440,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ramkumar811311/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/Ramkumar811311/DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Ramkumar811311/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Ramkumar811311/DSA/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Ramkumar811311/DSA/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ramkumar811311/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -925,6 +926,7 @@
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/Ramkumar811311/DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/Ramkumar811311/DSA/tree/master/3218-minimum-cost-for-cutting-cake-i) |
 | [3219-minimum-cost-for-cutting-cake-ii](https://github.com/Ramkumar811311/DSA/tree/master/3219-minimum-cost-for-cutting-cake-ii) |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Ramkumar811311/DSA/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/Ramkumar811311/DSA/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/Ramkumar811311/DSA/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ramkumar811311/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -1019,6 +1021,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ramkumar811311/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Ramkumar811311/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/Ramkumar811311/DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Ramkumar811311/DSA/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Ramkumar811311/DSA/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 ## Binary Indexed Tree
 |  |
