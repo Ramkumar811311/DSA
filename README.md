@@ -129,6 +129,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Ramkumar811311/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ramkumar811311/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Ramkumar811311/DSA/tree/master/3731-find-missing-elements) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/Ramkumar811311/DSA/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ramkumar811311/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Ramkumar811311/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Hash Table
@@ -547,6 +548,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Ramkumar811311/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ramkumar811311/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Ramkumar811311/DSA/tree/master/3731-find-missing-elements) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/Ramkumar811311/DSA/tree/master/3776-minimum-moves-to-balance-circular-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -934,6 +936,7 @@
 | [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/Ramkumar811311/DSA/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ramkumar811311/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ramkumar811311/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/Ramkumar811311/DSA/tree/master/3776-minimum-moves-to-balance-circular-array) |
 ## Design
 |  |
 | ------- |
